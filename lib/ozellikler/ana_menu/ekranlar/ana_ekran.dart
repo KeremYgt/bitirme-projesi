@@ -11,6 +11,7 @@ import '../../fitness/ekranlar/fitness_ana_ekrani.dart';
 import '../../beslenme/ekranlar/beslenme_ana_ekrani.dart';
 import '../../gelisim_tahmini/ekranlar/gelisim_tahminleyici_ekrani.dart';
 import '../../fitness/ekranlar/fitness_beslenme_ana_ekrani.dart';
+import '../../antrenman/ekranlar/kronometre_ekrani.dart';
 
 class AnaEkran extends StatelessWidget {
   const AnaEkran({super.key});
@@ -149,6 +150,18 @@ class AnaEkran extends StatelessWidget {
                     Navigator.push(
                       context,
                       SayfaGecisi.olustur(const GelisimTahminleyiciEkrani()),
+                    );
+                  },
+                ),
+                ListTile(
+                  leading: const Icon(Icons.timer_outlined, color: UygulamaRenkleri.vurgu),
+                  title: const Text('Kronometre & Sayaç', style: TextStyle(color: Colors.white70)),
+                  onTap: () {
+                    HapticFeedback.lightImpact();
+                    Navigator.pop(context);
+                    Navigator.push(
+                      context,
+                      SayfaGecisi.olustur(const KronometreEkrani()),
                     );
                   },
                 ),

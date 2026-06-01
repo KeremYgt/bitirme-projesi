@@ -38,7 +38,7 @@ class GeminiServisi {
       
       return defaultKey;
     } catch (e) {
-      // Çevrimdışı / yetki hatası durumunda doğrudan yedek anahtarı döndürr
+      // Çevrimdışı / yetki hatası durumunda doğrudan yedek anahtarı döndür
       return '';
     }
   }
