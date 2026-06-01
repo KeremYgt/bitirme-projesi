@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "406373130033",
+    "project_id": "bitirme-projesi-b7f28",
+    "storage_bucket": "bitirme-projesi-b7f28.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:406373130033:android:8bcca6a9f60ca98cf2da10",
+        "android_client_info": {
+          "package_name": "com.example.bitirme_projesi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDPcGKdpTAidmscettXsULf8tG4emCYvK8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
